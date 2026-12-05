@@ -1,21 +1,36 @@
 <!doctype html>
 <html lang="en">
-  <head>
+    <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Portofolio</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-  </head>
-  <style>
-    .jumbotron{ 
-      padding-top: 2rem ;
-      background-color: #ebfcff;
-    }
+    <style>
+      .jumbotron {
+        padding-top: 2rem;
+        background-color: #ebfcff;
+      }
 
-    #projects{
-      background-color: #c2e8f6;
-    }
-  </style>
+      #projects {
+        background-color: #c2e8f6;
+      }
+
+      .about-text {
+        text-align: justify;
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+
+      @media (min-width: 768px) {
+        .about-text {
+          text-align: center;
+          font-size: 1rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
     <!-- Navbar -->
  <nav class="navbar navbar-expand-lg  navbar-dark bg-primary">
   <div class="container">
@@ -47,34 +62,32 @@
     <!-- Akhir Navbar -->
 
     <!-- Jumbotron -->
-     <Section class="jumbotron text-center">
+     <section class="jumbotron text-center">
      <img src="Fotoprofile.jpeg" alt="Profile" width="150" class="rounded-circle" />
        <h1 class="display-4">HeriYanto</h1>
      <p class="lead">Mahasiswa</p>
-     </Section>
+     </section>
      <!-- Akhir Jumbotron-->
 
      <!-- About -->
-     <section id="about">
-     <div class="container">
-      <div class="row text-center">
+<section id="about">
+  <div class="container">
+    <div class="row text-center">
       <div class="col">
         <h2>About Me</h2>
       </div>
+    </div>
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-10">
+        <p class="about-text">Hallo! Saya mahasiswa Sistem Informasi di Universitas Pamulang (UNPAM) Kampus Serang. Saya suka membangun website dan mengembangkan ide jadi peluang usaha. Buat saya, teknologi itu alat untuk menciptakan solusi yang benar-benar bermanfaat. Lewat kuliah dan proyek-proyek yang saya kerjakan, saya terus mengasah kemampuan di bidang pengembangan web, sambil melatih pola pikir wirausaha untuk melihat peluang dan kebutuhan pengguna. Saya senang belajar hal baru dan terbuka untuk berkolaborasi.</p>
       </div>
-      <div class="row justify-content-center text-center">
-      <div class="col-10">
-      <p> Hallo! Saya mahasiswa Sistem Informasi di Universitas Pamulang (UNPAM) Kampus Serang. Saya suka membangun website dan mengembangkan ide jadi peluang usaha. Buat saya, teknologi itu alat untuk menciptakan solusi yang benar-benar bermanfaat.
-        Lewat kuliah dan proyek-proyek yang saya kerjakan, saya terus mengasah kemampuan di bidang pengembangan web, sambil melatih pola pikir wirausaha untuk melihat peluang dan kebutuhan pengguna. Saya senang belajar hal baru dan terbuka untuk berkolaborasi. </p> 
-      </div>
-     </div>
-     </div>
-
-     </section>
-     <!-- Akhir About -->
+    </div>
+  </div>
+</section>
+<!-- Akhir About -->
 
      <!-- Skills -->
-<section id="skills">
+     <section id="skills">
      <div class="container">
       <div class="row text-center">
       <div class="col">
@@ -83,7 +96,7 @@
       </div>
       <div class="row justify-content-center text-center">
       <div class="col-10">
-        <p>Html, Css, dan Melukis/Menggambar</p>
+      <p>Html, Css, dan Melukis/Menggambar </p>
       </div>
       </div>
      </div>
@@ -92,63 +105,70 @@
      <!-- Akhir Skills -->
 
      <!-- Projects -->
-     <section id="projects">
-     <div class="container">
-      <div class="row justify-content-center text-center mb-3 mt-5">
+<section id="projects">
+  <div class="container">
+    <div class="row justify-content-center text-center mb-3 mt-5">
       <div class="col">
         <h2>Projects</h2>
       </div>
-      </div>
-      <div class="row justify-content-center">
-        <div class="col-4">
-          <div class="card">
-  <img src="Project1.png" class="card-img-top" alt="Projects1">
-  <div class="card-body">
-    <p class="card-text">Web UMKM Herirasa. Web usaha kuliner ini dibuat dengan menggunakan HTML, CSS, JavaScript, dan dihosting menggunakan github. Dimana fiturnya terdiri dari navigasi antarhalaman (Beranda, Profil, Daftar Produk).</p>
-    <a href="https://yantoheri.github.io/Usaha-UMKM-Heri/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Buka Website</a>
-  </div>
-  </div>
+    </div>
+
+    <div class="row justify-content-center">
+
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+          <img src="Project1.png" class="card-img-top" alt="Project 1">
+          <div class="card-body d-flex flex-column">
+            <p class="card-text">Web UMKM Herirasa. Web usaha kuliner ini dibuat dengan menggunakan HTML, CSS, JavaScript, dan dihosting menggunakan github. Dimana fiturnya terdiri dari navigasi antarhalaman (Beranda, Profil, Daftar Produk).</p>
+            <a href="https://yantoheri.github.io/Usaha-UMKM-Heri/" class="btn btn-primary mt-auto" target="_blank" rel="noopener noreferrer">Buka Website</a>
+          </div>
         </div>
-        <div class="col-4">
-          <div class="card">
-  <img src="Project2.png" class="card-img-top" alt="Projects1">
-  <div class="card-body">
-    <p class="card-text"> Dapur Lezat (Jajanan Heri) Web ini dibuat dengan menggunakan Google Sites, serta lengkap dengan fitur Home, Menu, Tombol Pemesanan.</p>
-    <a href="https://sites.google.com/view/jajananheri/home" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Buka Website</a>
-  </div>
       </div>
-     </div>
-      <div class="col-4">
-          <div class="card">
-  <img src="Project3.png" class="card-img-top" alt="Projects1">
-  <div class="card-body">
-    <p class="card-text">Web Statis E-Commerce/Toko Kuliner. Web antarmuka ini dibuat menggunakan HTML dan CSS. Fokus utama dari desain ini adalah kemudahan navigasi pengguna agar dapat langsung melihat menu unggulan dari web ini.</p>
-    <a href="https://yantoheri.github.io/Toko-Online/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Buka Website</a>
+
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+          <img src="Project2.png" class="card-img-top" alt="Project 2">
+          <div class="card-body d-flex flex-column">
+            <p class="card-text">Dapur Lezat (Jajanan Heri) Web ini dibuat dengan menggunakan Google Sites, serta lengkap dengan fitur Home, Menu, Tombol Pemesanan.</p>
+            <a href="https://sites.google.com/view/jajananheri/home" class="btn btn-primary mt-auto" target="_blank" rel="noopener noreferrer">Buka Website</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+          <img src="Project3.png" class="card-img-top" alt="Project 3">
+          <div class="card-body d-flex flex-column">
+            <p class="card-text">Web Statis E-Commerce/Toko Kuliner. Web antarmuka ini dibuat menggunakan HTML dan CSS. Fokus utama dari desain ini adalah kemudahan navigasi pengguna agar dapat langsung melihat menu unggulan dari web ini.</p>
+            <a href="https://yantoheri.github.io/Toko-Online/" class="btn btn-primary mt-auto" target="_blank" rel="noopener noreferrer">Buka Website</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+          <img src="Project4.png" class="card-img-top" alt="Project 4">
+          <div class="card-body d-flex flex-column">
+            <p class="card-text">Perpustakaan Digital. Proyek Web perpustakaan digital yang mempermudah pengguna menelusuri koleksi buku berdasarkan kategori topik, Melakukan peminjaman buku secara online, dan mengakses fitur utama seperti pendaftaran serta profil pengguna.</p>
+            <a href="https://yantoheri.github.io/PerpustakaanDigital/" class="btn btn-primary mt-auto" target="_blank" rel="noopener noreferrer">Buka Website</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-12 col-md-6 col-lg-4 mb-4">
+        <div class="card h-100">
+          <img src="Project5.png" class="card-img-top" alt="Project 5">
+          <div class="card-body d-flex flex-column">
+            <p class="card-text">Website Kegiatan Mahasiswa. Web pendaftaran kegiatan mahasiswa ini dibuat dengan berbasis HTML dan CSS yang memuat navigasi antarmuka serta formulir input data peserta, melihat kegiatan mahasiswa, dan lengkap dengan berbagai tipe kontrol formulir standar.</p>
+            <a href="https://yantoheri.github.io/Pendaftaran-mahasiswa/" class="btn btn-primary mt-auto" target="_blank" rel="noopener noreferrer">Buka Website</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
   </div>
-  </div>
-  </div>
-      <div class="col-4">
-      <div class="card">
-  <img src="Project4.png" class="card-img-top" alt="Projects1">
-  <div class="card-body">
-    <p class="card-text">Perpustakaan Digital. Proyek Web perpustakaan digital yang mempermudah pengguna menelusuri koleksi buku berdasarkan kategori topik, Melakukan peminjaman buku secara online, dan mengakses fitur utama seperti pendaftaran serta profil pengguna.</p>
-    <a href="https://yantoheri.github.io/PerpustakaanDigital/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Buka Website</a>
-  </div>
-  </div>
-  </div>
-   <div class="col-4">
-          <div class="card">
-  <img src="Project5.png" class="card-img-top" alt="Projects1">
-  <div class="card-body">
-    <p class="card-text">Website Kegiatan Mahasiswa. Web pendaftaran kegiatan mahasiswa ini dibuat dengan berbasis HTML dan CSS yang memuat navigasi antarmuka serta formulir input data peserta, melihat kegiatan mahasiswa, dan lengkap dengan berbagai tipe kontrol formulir standar..</p>
-    <a href="https://yantoheri.github.io/Pendaftaran-mahasiswa/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Buka Website</a>
-   </div>
-  </div>
-   </div>
-  </div>
-   </div>
-  </section>
-     <!-- Akhir Projects-->
+</section>
+<!-- Akhir Projects -->
 
      <!-- Contact -->
     <section id="contact">
